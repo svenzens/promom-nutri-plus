@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://promom-nutri-plus.vercel.app/sitemap.xml
